@@ -31,7 +31,7 @@ If you selected component testing at installation, you can run component tests a
 npx playwright test --config=playwright-ct.config.ts
 ```
 
-## New: Component Testing
+## Component Testing
 
 As of Playwright 1.62, Component Testing is out of experimental and compatible with Angular !
 
@@ -215,3 +215,8 @@ ng generate component-test
 Still using Protractor ?
 
 Read the [Migrating from Protractor](https://playwright.dev/docs/protractor) guide on the official Playwright website.
+
+---
+
+⭐ If you like this project, star it on GitHub - it helps!
+🐛 You ran into a bug or have a feature request? [Add an issue on GitHub](https://github.com/jfgreffier/playwright-ng-schematics/issues)
